@@ -1,0 +1,19 @@
+First baby step: move day scheduling data into SQLite
+
+Create a Django app (for example, "bootcamp") and a BootcampDay model containing
+the day number, title, and start/end section and lesson boundaries. Day 1 in the
+existing JavaScript data could map to one database record.
+
+Create and run Django migrations, then import the existing day records into
+SQLite using a management command or seed script. Update the day view so Python
+looks up the requested day by URL rather than relying only on the JavaScript
+schedule object. Pass the database record to index.html and use it for the day
+number/title to begin with.
+
+Keep bootcamp_content.js and set_up_page_by_day.js responsible for sections,
+lessons, and challenges for this first step. The aim is to learn Django apps,
+models, migrations, ORM queries, data importing, views, and template context
+without redesigning the whole page.
+
+After this works, the next migration can move Section, Lesson, and Challenge
+data into SQLite and gradually replace the JavaScript course-content objects.
